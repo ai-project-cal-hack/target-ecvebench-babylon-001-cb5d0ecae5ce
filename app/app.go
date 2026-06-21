@@ -876,9 +876,6 @@ func BlockedAddresses() map[string]bool {
 		modAccAddrs[authtypes.NewModuleAddress(acc).String()] = true
 	}
 
-	// allow the following addresses to receive funds
-	delete(modAccAddrs, appparams.AccGov.String())
-
 	return modAccAddrs
 }
 
